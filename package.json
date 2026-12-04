@@ -1,0 +1,40 @@
+{
+  "name": "web-stickerwaaudio",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "test": "node --test src/lib/sticker-utils.test.ts src/server/media.test.mjs src/server/auth-store.test.mjs src/server/tiktok.test.mjs && node node_modules/wa-sound-sticker/test/wire.test.js && node node_modules/wa-sound-sticker/test/sender.test.js",
+    "start": "node dist/server/entry.mjs"
+  },
+  "dependencies": {
+    "@astrojs/node": "11.1.15",
+    "@astrojs/react": "^7.1.9",
+    "@radix-ui/react-label": "^2.1.17",
+    "@radix-ui/react-progress": "^1.2.1",
+    "@radix-ui/react-slider": "^1.6.1",
+    "@radix-ui/react-slot": "^1.5.0",
+    "@radix-ui/react-tabs": "^1.2.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "astro": "^7.4.14",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.87.0",
+    "qrcode": "1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "0.35.6",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "wa-sound-sticker": "https://codeload.github.com/alkhrzmy/wa-sound-sticker/tar.gz/5ffe38bad5434e94a62b3a5ddc26580c8a8844ff"
+  }
+}
